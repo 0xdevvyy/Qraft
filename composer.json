@@ -1,0 +1,19 @@
+{
+    "name": "0xdevyy/qraft",
+    "description": "Craft QR code with php",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "0xdevyy\\Qraft\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "0xdevvyy",
+            "email": "pullhead45@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
