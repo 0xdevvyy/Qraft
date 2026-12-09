@@ -22,3 +22,7 @@ usage instructions will be added when the package's setup and API are ready.
 ## License
 
 Qraft is available under the MIT License. See [LICENSE](LICENSE) for details.
+
+## Contrubutions
+
+See [CONTRIBUTION.md](CONTRIBUTION.md) on which how you can contribute to the project.
